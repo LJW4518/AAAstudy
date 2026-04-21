@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* >只选择子代span ，不选孙子*/
+        div >span {
+            color: green;
+        }
+
+        a:link{
+            font-size: 14px;
+            color: #444;
+            line-height: 30px;
+        }
+        a:hover{
+            font-size: 14px;
+            color: orange;
+            line-height: 30px;
+        }
+        a:active{
+            font-size: 14px;
+            color: red;
+            line-height: 30px;
+        }
+        .box:hover{
+            color: aqua;
+        }
+        .box:active{
+            color: red
+        }
+    </style>
+
+</head>
+<body>
+    <div>
+        <span>这是绿色</span>
+        <p>
+            <span>我不知道</span>
+        </p>
+    </div>
+    <ul>
+        <li>
+            <a href="#">人民警察是党和人民完全可以信赖的队伍</a>
+        </li>
+        <li>
+           <a href="#">委内瑞拉三次感谢中国 为什么？</a> 
+        </li>
+        <li>
+            <a href="#" class="box">一图梳理：美强索格陵兰岛惹众怒 北约内讧</a>
+        </li>
+    </ul>
+</body>
+</html>

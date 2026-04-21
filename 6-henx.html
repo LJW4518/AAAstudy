@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dl-container{
+             display: flex;          /* 启用 Flex 布局，子元素横向排列 */
+            gap: 30px;              /* 每个 dl 之间的间距，避免挤在一起 */
+            flex-wrap: wrap;        /* 屏幕宽度不够时自动换行，适配移动端 */
+            padding: 20px;          /* 容器内边距，美化布局 */
+        }
+
+        .dl-container dl {
+            margin: 0;              /* 清除默认的外边距 */
+            padding: 0;             /* 清除默认的内边距 */
+            text-align: center;     /* 文字居中，视觉更整齐 */
+        }
+
+         .dl-container dt {
+            font-weight: bold;      /* 加粗标题 */
+            font-size: 16px;        /* 标题字号 */
+            margin-bottom: 8px;     /* 标题和下方 dd 之间的间距 */
+        }
+         .dl-container dd {
+            margin: 4px 0;          /* 清除默认的左侧外边距，只保留上下间距 */
+            padding: 0;
+            list-style: none;       /* 清除默认列表样式（如果有） */
+        }
+    </style>
+</head>
+<body>
+    <div class="dl-container">
+        <dl>
+            <dt>门诊</dt>
+            <dd>象牙引言</dd>
+            <dd>教育优惠</dd>
+        
+        </dl>
+        <dl>
+         <dt>阿斯顿</dt>
+            <dd>包括</dd>
+        </dl>
+        <dl>
+         <dt>美食</dt>
+         <dd>麦当劳</dd>
+            <dd>肯德基</dd>
+        </dl>
+    </div>
+
+    <table border="1">
+        <tr>
+        <th>姓名</th>
+        <th>语文</th>
+        <th>数学</th>
+        <th>英语</th>
+        </tr>
+        <tr>
+        <td>张三</td>
+        <td>98</td>
+        <td>78</td>
+        <td>65</td>
+        </tr>
+    </table>
+    <!-- from 表单区域 -->
+    <!-- action 发送数据地址 -->
+    <form action="">    
+    文本框：<input type="text" placeholder="输入用户名">
+    <br><br>
+    密码框：<input type="password">
+    <button type="submit">提交</button> 
+    <button type="reset">重置</button> 
+    <button type="button">普通</button> 
+</body>
+    </form>
+    <br><br>
+    单选：<input type="radio">
+    <br><br>
+    <input type="radio"  name="gerden" id="man"> <label for="man">男</label>
+    
+    <label><input type="radio" name="gerden" checked id="gilr"> 女</label>
+    <br><br>
+    多选：<input type="checkbox">
+
+    <select>    
+        <option value="">北京</option>
+        <option>上海</option>
+        <option selected>天津</option>
+    </select>
+"
+    <textarea rows="5" cols="30">默认输入...</textarea>
+    <br><br>
+    
+    <div>大盒子</div><div>大盒子</div>
+    <span>小盒子</span><span>小盒子</span>
+    啦啦啦啦&nbsp;啦&lt;g&gt;<br>
+
+    <ul>
+        <li>
+            
+            <h3><a href="https://www.163.com/dy/article/KIRRMFSU051492T3.html"target="_blank">
+                <img src="https://nimg.ws.126.net/?url=http%3A%2F%2Fcms-bucket.ws.126.net%2F2026%2F0109%2F7faec23ep00t8lhak0019c0009c0070c.png&thumbnail=140y88&quality=100&type=jpg" width="100" >
+            领导30万员工1万，申万期货员工质疑年终奖分配遭停职，和总经理起冲突，双方已报警</a></h3> 
+        </li>
+        <li>
+            
+            <h3><a href="https://www.163.com/dy/article/KIRO3GHL051492T3.html" target="_blank">
+                <img src="https://nimg.ws.126.net/?url=http%3A%2F%2Fcms-bucket.ws.126.net%2F2026%2F0109%2F548e1f83p00t8lfrf004ec0009c0070c.png&thumbnail=140y88&quality=100&type=jpg" width="100">
+                云南一61岁老妇杀害13岁男孩，一审获死刑</a></h3>
+        </li>
+        <li>
+        <h3><a href="https://www.163.com/dy/article/KIRAETU10514R9KQ.html" target="_blank"><img src="https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F0109%2Fb2fc54baj00t8l1yc000kd000hs00a0g.jpg&thumbnail=140y88&quality=100&type=jpg" width="100">兼职“帮人表白、代人道歉”，现在“身份证丢了，我这个人也要注销？”</a>
+        </li>
+    </ul>
+
+</html>

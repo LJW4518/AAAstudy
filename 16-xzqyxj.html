@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCS特性-优先级</title>
+    <!-- *<标签选择器（div,p,..）<.类选择器<id选择器#<行内样式<!important -->
+    <!-- !important提权功能，提高权重 (最高)-->
+    <style>
+    
+        *{
+            color: antiquewhite !important;
+        }
+        div{
+            color: blueviolet;
+        }
+        
+        .box{
+            color: aqua;
+        }
+        #text{
+            color: chartreuse;
+        }
+    </style>
+</head>
+<body>
+    <div class="box" id="text" style="color: crimson;">标签</div>
+</body>
+</html>
